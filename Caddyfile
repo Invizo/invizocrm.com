@@ -1,0 +1,22 @@
+# Runs behind a proxy that has the certificate.
+{
+	admin off
+	auto_https off
+	persist_config off
+}
+
+:80 {
+	root * /srv
+	encode zstd gzip
+	@www host www.invizocrm.com
+	redir @www https://invizocrm.com{uri} permanent
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		Content-Security-Policy "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+		-Server
+	}
+	@kept path /fonts/* /pictures/*
+	header @kept Cache-Control "public, max-age=86400"
+	file_server
+}
