@@ -3,7 +3,7 @@ import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "nod
 import { marked } from "marked";
 
 const GROUPS = [
-  ["Start", ["index", "install", "first-steps"]],
+  ["Start", ["index", "demo", "install", "first-steps"]],
   ["Assistant and chat", ["ai-assistant", "website-chat", "inbox", "help-center"]],
   ["Daily work", ["today-and-results", "people-records", "properties", "requests", "deals", "calendar"]],
   ["Messages", ["email", "whatsapp-sms", "automation"]],
