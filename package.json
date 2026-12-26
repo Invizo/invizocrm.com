@@ -1,0 +1,11 @@
+{
+  "name": "invizocrm-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs": "node make-docs.mjs"
+  },
+  "devDependencies": {
+    "marked": "^18.4.4"
+  }
+}

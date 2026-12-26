@@ -1,6 +1,8 @@
 # invizocrm.com
 
-The landing page of [InvizoCRM](https://github.com/Invizo/invizocrm). Plain files in `public/`, with no build step and no script.
+The landing page of [InvizoCRM](https://github.com/Invizo/invizocrm). Plain files in `public/`, without scripts.
+
+The documentation is written in `docs/*.md`. After a change, run `pnpm install && pnpm run docs` and commit `docs/` and `public/docs/` together.
 
 To look at it: `python3 -m http.server 4802 --directory public`, then open http://localhost:4802.
 
