@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "docs": "node make-docs.mjs"
+    "pages": "node make-pages.mjs && node make-docs.mjs"
   },
   "devDependencies": {
     "marked": "^18.4.4"

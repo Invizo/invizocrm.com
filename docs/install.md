@@ -8,7 +8,7 @@ You need Docker 28 or newer with Compose. Building the app needs about 4 GB of m
 ## 1. Get the code
 
 ```sh
-git clone --branch v0.1.0 https://github.com/Invizo/invizocrm.git
+git clone https://github.com/Invizo/invizocrm.git
 cd invizocrm
 ```
 

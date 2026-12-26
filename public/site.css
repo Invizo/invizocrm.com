@@ -1,8 +1,9 @@
-@font-face { font-family: "Bricolage Grotesque"; src: url("fonts/bricolage.woff2") format("woff2"); font-weight: 500 700; font-display: swap; }
-@font-face { font-family: Inter; src: url("fonts/inter.woff2") format("woff2"); font-weight: 400 650; font-display: swap; }
+@font-face { font-family: "Bricolage Grotesque"; src: url("/fonts/bricolage.woff2") format("woff2"); font-weight: 500 700; font-display: swap; }
+@font-face { font-family: Inter; src: url("/fonts/inter.woff2") format("woff2"); font-weight: 400 650; font-display: swap; }
 
 :root {
-  color-scheme: light dark;
+  /* Light for everyone, also on a device set to dark. */
+  color-scheme: light;
   --page: light-dark(#fafafa, #0f0f11);
   --surface: light-dark(#ffffff, #18181b);
   --line: light-dark(#e4e4e7, #303036);
@@ -49,7 +50,7 @@ img { display: block; max-width: 100%; height: auto; }
 .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 32px; padding-block: 14px; }
 .top a { display: inline-flex; align-items: center; min-height: 44px; color: var(--text); text-decoration: none; }
 .top nav { display: flex; flex-wrap: wrap; gap: 0 28px; }
-.top nav a:hover { text-decoration: underline; }
+.top nav a:hover, .top nav a[aria-current] { text-decoration: underline; }
 .top .icon { justify-content: center; min-width: 44px; margin-inline-end: -9px; }
 .mark { fill: var(--brand); stroke: var(--brand); }
 .mark-i { fill: light-dark(#ffffff, #141a2b); }
@@ -106,8 +107,23 @@ img { display: block; max-width: 100%; height: auto; }
 .features dt { font-size: 18px; font-weight: 650; }
 .features dd { margin: 6px 0 0; color: var(--second); font-size: 16px; }
 
-.install { padding-block: clamp(64px, 9vw, 112px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 40px 64px; align-items: center; }
-.install h2 { margin-bottom: 24px; }
+.features dt { display: flex; align-items: center; gap: 10px; }
+.features dt a { color: var(--text); text-decoration: none; }
+.features dt a:hover { text-decoration: underline; }
+.features .line { flex: none; fill: none; stroke: var(--brand); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.features .go, .start .go { justify-content: flex-start; }
+
+.start { padding-block: clamp(64px, 9vw, 112px); }
+.start .lead { margin-top: 16px; }
+
+/* Always there to ask a person. The ring stands still for people who prefer less motion. */
+.whatsapp { position: fixed; right: 20px; bottom: 20px; z-index: 4; display: grid; place-items: center; width: 60px; height: 60px; border-radius: 50%; background: #0f7a41; color: #ffffff; box-shadow: 0 4px 16px rgb(0 0 0 / 0.25); }
+.whatsapp:hover { background: #0b6335; }
+.whatsapp:focus-visible { border-radius: 50%; }
+.whatsapp::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 50%; background: #0f7a41; animation: ring 2.4s ease-out infinite; }
+.whatsapp:hover::before, .whatsapp:focus-visible::before { animation: none; }
+@keyframes ring { 0% { transform: scale(1); opacity: 0.5; } 70%, 100% { transform: scale(1.7); opacity: 0; } }
+
 pre { margin: 0; padding: 24px; overflow-x: auto; border: 1px solid #303036; border-radius: 12px; background: light-dark(#18181b, #0a0a0c); color: #f4f4f5; font: 14px/1.75 ui-monospace, "SFMono-Regular", Consolas, monospace; }
 pre span { color: #a1a1aa; }
 
@@ -118,13 +134,13 @@ summary { padding: 16px 0; font-size: 18px; font-weight: 600; cursor: pointer; }
 details p { color: var(--second); padding-bottom: 8px; }
 
 .last .hero { padding-block: 72px 40px; }
-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 48px; padding-block: 32px 48px; font-size: 15px; color: var(--second); }
+footer { padding-right: 88px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 48px; padding-block: 32px 48px; font-size: 15px; color: var(--second); }
 footer p { margin: 0; max-width: 52ch; padding-top: 10px; }
 footer nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
 footer a { display: inline-flex; align-items: center; min-height: 44px; color: var(--text); }
 
 @media (max-width: 860px) {
-  .story ol, .install, .questions { grid-template-columns: minmax(0, 1fr); }
+  .story ol, .questions { grid-template-columns: minmax(0, 1fr); }
   .story li { padding: 24px 20px; }
   .story li:nth-child(2) { grid-area: auto; }
   .window .chat { right: -12px; width: 34%; }
@@ -137,8 +153,10 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; color: v
   .window .chat { position: static; width: 100%; border: 0; height: 400px; object-fit: cover; object-position: top; border-radius: 7px 7px 0 0; }
 }
 @media (max-width: 520px) {
+  .top { position: relative; }
   .top nav { width: 100%; justify-content: space-between; gap: 0 12px; }
+  .top .icon { position: absolute; top: 14px; right: 0; }
   .go .button { width: 100%; }
   h1 { text-wrap: wrap; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .whatsapp::before { animation: none; } }
