@@ -152,7 +152,7 @@ write("features", {
   main: `<main id="content">
 <section class="wrap opening">
 <h1>Everything InvizoCRM does</h1>
-<p class="lead">An AI-powered CRM for real estate. All of it is in one version, and that version is free.</p>
+<p class="lead">An open-source real estate CRM with an AI assistant. All of it is in one version, and that version is free.</p>
 <nav aria-label="Features on this page"><ul class="jump">
 ${GROUPS.flatMap(({ features }) => features).map((one) => `<li><a href="#${one.id}">${icon(one.icon)}${escape(one.name)}</a></li>`).join("\n")}
 </ul></nav>

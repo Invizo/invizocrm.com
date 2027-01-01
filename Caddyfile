@@ -10,6 +10,9 @@
 	encode zstd gzip
 	@www host www.invizocrm.com
 	redir @www https://invizocrm.com{uri} permanent
+	# Pages of an earlier product with the same name. 410 tells search engines that they will not come back.
+	@gone path /terms /terms/
+	respond @gone "This page no longer exists. InvizoCRM is now an open-source real estate CRM: https://invizocrm.com/" 410
 	header {
 		X-Content-Type-Options nosniff
 		Referrer-Policy strict-origin-when-cross-origin

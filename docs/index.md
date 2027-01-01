@@ -3,7 +3,7 @@ title: Documentation
 description: Everything you need to install InvizoCRM, set it up and work with it.
 ---
 
-InvizoCRM is an AI-powered CRM for real estate that runs on your own server. These pages explain each part in the order most agencies need it.
+InvizoCRM is an open-source real estate CRM with an AI assistant. It runs on your own server. These pages explain each part in the order most agencies need it.
 
 ## Start here
 

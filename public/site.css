@@ -57,9 +57,9 @@ img { display: block; max-width: 100%; height: auto; }
 .top .name { gap: 10px; font-family: "Bricolage Grotesque", Inter, sans-serif; font-size: 22px; font-weight: 650; }
 
 .hero { padding-block: clamp(24px, 3vw, 36px) 32px; text-align: center; }
-.hero h1, .hero h2 { max-width: 15ch; margin-inline: auto; }
-.hero h2 { max-width: 20ch; }
-.hero .lead { margin: 20px auto 0; }
+.hero h1, .hero h2 { max-width: 20ch; margin-inline: auto; }
+.hero h1 { max-width: 25ch; }
+.hero .lead { margin: 20px auto 0; text-wrap: balance; }
 .hero .small { margin: 0 auto; }
 .go { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; max-width: none; margin: 28px 0 16px; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 24px; border: 1px solid var(--control); border-radius: 8px; background: var(--surface); color: var(--text); font-weight: 600; text-decoration: none; }
