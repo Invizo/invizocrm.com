@@ -1,0 +1,166 @@
+{
+ "/": {
+  "changed": "2027-01-01",
+  "content": "9431662ae49a7c41"
+ },
+ "/features/": {
+  "changed": "2027-01-01",
+  "content": "c976ab9a3712831e"
+ },
+ "/install/": {
+  "changed": "2027-01-01",
+  "content": "92e3f3486c84f86a"
+ },
+ "/contact/": {
+  "changed": "2026-12-26",
+  "content": "5ad47119ad326fe7"
+ },
+ "/self-hosted-real-estate-crm/": {
+  "changed": "2027-01-01",
+  "content": "409c0761ef8bb48a"
+ },
+ "/real-estate-crm-docker/": {
+  "changed": "2027-01-01",
+  "content": "70ce5e337126ed99"
+ },
+ "/real-estate-crm-mcp/": {
+  "changed": "2027-01-01",
+  "content": "bb03bd1a73dc1a6b"
+ },
+ "/open-source-estate-agent-software/": {
+  "changed": "2027-01-01",
+  "content": "ee34ec81a00915cd"
+ },
+ "/compare/open-source-real-estate-crms/": {
+  "changed": "2027-01-01",
+  "content": "d15a933b39418c8e"
+ },
+ "/compare/insulacrm-alternative/": {
+  "changed": "2027-01-01",
+  "content": "c08dddd8e4a45dd4"
+ },
+ "/compare/atomic-crm/": {
+  "changed": "2027-01-01",
+  "content": "cd5043ad66fe0523"
+ },
+ "/compare/espocrm-real-estate/": {
+  "changed": "2027-01-01",
+  "content": "ffd9fb3a5cf66828"
+ },
+ "/real-estate-chatbot-open-source/": {
+  "changed": "2027-01-01",
+  "content": "b4ed1812657e515a"
+ },
+ "/feeds/rightmove-blm/": {
+  "changed": "2027-01-01",
+  "content": "1ee6e34a960cd3cc"
+ },
+ "/feeds/openimmo/": {
+  "changed": "2027-01-01",
+  "content": "8d795822460a928d"
+ },
+ "/feeds/kyero-xml/": {
+  "changed": "2027-01-01",
+  "content": "1f9f314b7c90daf4"
+ },
+ "/docs/": {
+  "changed": "2027-01-01",
+  "content": "bbb53b373a441c45"
+ },
+ "/docs/demo.html": {
+  "changed": "2026-12-26",
+  "content": "31782b8c16ccb46d"
+ },
+ "/docs/install.html": {
+  "changed": "2027-01-01",
+  "content": "48d6273306531fbd"
+ },
+ "/docs/first-steps.html": {
+  "changed": "2026-12-26",
+  "content": "6d8eb2c3b9947c87"
+ },
+ "/docs/ai-assistant.html": {
+  "changed": "2026-12-26",
+  "content": "baba3b3e9c67ae09"
+ },
+ "/docs/website-chat.html": {
+  "changed": "2027-01-01",
+  "content": "c289afa4b6c970de"
+ },
+ "/docs/inbox.html": {
+  "changed": "2026-12-26",
+  "content": "ecbe1f269763f2ae"
+ },
+ "/docs/help-center.html": {
+  "changed": "2026-12-26",
+  "content": "98bbca78d1b28381"
+ },
+ "/docs/today-and-results.html": {
+  "changed": "2026-12-26",
+  "content": "131d0bf194108d74"
+ },
+ "/docs/people-records.html": {
+  "changed": "2026-12-26",
+  "content": "146bf6de6dfa42f5"
+ },
+ "/docs/properties.html": {
+  "changed": "2026-12-26",
+  "content": "a663f01bf0e952e6"
+ },
+ "/docs/requests.html": {
+  "changed": "2026-12-26",
+  "content": "75b866d9ca5b7625"
+ },
+ "/docs/deals.html": {
+  "changed": "2026-12-26",
+  "content": "0d48c36227621159"
+ },
+ "/docs/calendar.html": {
+  "changed": "2026-12-26",
+  "content": "38ca67ebf543c2d3"
+ },
+ "/docs/email.html": {
+  "changed": "2026-12-26",
+  "content": "62be048c8959fee4"
+ },
+ "/docs/whatsapp-sms.html": {
+  "changed": "2026-12-26",
+  "content": "fcdf56ff6a4735d5"
+ },
+ "/docs/automation.html": {
+  "changed": "2026-12-26",
+  "content": "b1bec70eb8f830c6"
+ },
+ "/docs/moving-in.html": {
+  "changed": "2027-01-01",
+  "content": "b6556b5907aa65d3"
+ },
+ "/docs/enquiries.html": {
+  "changed": "2026-12-26",
+  "content": "797a3c39f2d66ed4"
+ },
+ "/docs/feeds.html": {
+  "changed": "2027-01-01",
+  "content": "6d111a42a1eab206"
+ },
+ "/docs/people-and-roles.html": {
+  "changed": "2026-12-26",
+  "content": "96c1c11ca1212b2e"
+ },
+ "/docs/ai-apps.html": {
+  "changed": "2027-01-01",
+  "content": "36c92f1aea57a9cc"
+ },
+ "/docs/api.html": {
+  "changed": "2026-12-26",
+  "content": "8a29de9011e559fa"
+ },
+ "/docs/put-it-online.html": {
+  "changed": "2027-01-01",
+  "content": "b33d9bd61a77d230"
+ },
+ "/docs/backup-and-update.html": {
+  "changed": "2026-12-26",
+  "content": "11845bd86e797a7d"
+ }
+}

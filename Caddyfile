@@ -30,6 +30,10 @@
 	header @checker Content-Security-Policy "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
 	@samples path *.blm
 	header @samples Content-Type "text/plain; charset=utf-8"
+	# Pages, styles and scripts: a browser may keep a copy, but it has to ask whether the copy is still right. Without
+	# this it guesses, and people see an old page after an update.
+	@fresh not path /fonts/* /pictures/*
+	header @fresh Cache-Control no-cache
 	@kept path /fonts/* /pictures/*
 	header @kept Cache-Control "public, max-age=86400"
 	file_server

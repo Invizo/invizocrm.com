@@ -147,7 +147,7 @@ const feature = (one, eager) => `<article class="feature" id="${one.id}">
 </article>`;
 
 write("features", {
-  title: "Features",
+  title: "Real Estate CRM Features: AI Chat, Leads, Viewings",
   description: "Everything InvizoCRM does for an estate agency, with pictures: AI assistant, inbox, properties, leads, deals, calendar, automation and more.",
   main: `<main id="content">
 <section class="wrap opening">

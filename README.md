@@ -6,6 +6,8 @@ The home page is `public/index.html`, written by hand. Its header, footer and Wh
 
 Each file in `landing/` is one page that answers one question, such as which server the CRM needs. `make-landing.mjs` writes them and stops when two pages are about the same search, a title is too long, or a link to the demo or GitHub is missing. What we say about other products and formats is kept in `landing/rivals.mjs` with its source and the day we read it. Read the source again before you change a date. The build warns after 90 days.
 
+`dates.json` holds the day on which the content of each page last changed. The build keeps it up to date and writes the days into the sitemap, so commit it too. A change of the header, footer or styles does not count.
+
 The BLM checker is in `public/feeds/rightmove-blm/`, its tests run with `pnpm test`. The numbers on server size come from `measure/`: start the workflow Measure on GitHub, or run `measure/measure.sh image 4` on an empty machine, and keep the result in `measure/results/`.
 
 To look at it: `python3 -m http.server 4802 --directory public`, then open http://localhost:4802.

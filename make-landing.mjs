@@ -1,5 +1,6 @@
 // Writes the pages of landing/, one for each question people search for. Run `pnpm run pages` after a change and commit the result.
 import { existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { changedOn } from "./dates.mjs";
 import { page } from "./page.mjs";
 import { DEMO, GITHUB, escape, street } from "./landing/kit.mjs";
 import { landingPages as pages } from "./landing/pages.mjs";
@@ -43,7 +44,7 @@ for (const [number, one] of pages.entries()) {
         description: one.description,
         inLanguage: "en",
         datePublished: published,
-        dateModified: one.changed ?? published,
+        dateModified: "CHANGED",
         isPartOf: { "@type": "WebSite", "@id": `${SITE}#website`, name: "InvizoCRM", url: SITE },
         about: { "@type": "SoftwareApplication", "@id": `${SITE}#software`, name: "InvizoCRM", url: SITE },
         publisher: { "@type": "Organization", "@id": `${SITE}#publisher`, name: "Invizo", url: "https://invizo.io" },
@@ -63,19 +64,17 @@ for (const [number, one] of pages.entries()) {
   });
 
   mkdirSync(`public/${one.path}`, { recursive: true });
-  writeFileSync(
-    `public/${one.path}index.html`,
-    page({
-      path: one.path,
-      title: one.title,
-      description: one.description,
-      styles: ["landing.css"],
-      scripts: one.scripts ?? [],
-      type: "article",
-      color: "#cfe0e8",
-      bar: "sky",
-      data,
-      main: `<main id="content">
+  const made = page({
+    path: one.path,
+    title: one.title,
+    description: one.description,
+    styles: ["landing.css"],
+    scripts: one.scripts ?? [],
+    type: "article",
+    color: "#cfe0e8",
+    bar: "sky",
+    data,
+    main: `<main id="content">
 <section class="answer sky">
 <div class="wrap">
 <div class="say">
@@ -103,8 +102,8 @@ ${related.join("\n")}
 </ul></nav>
 </div></section>
 </main>`,
-    }),
-  );
+  });
+  writeFileSync(`public/${one.path}index.html`, made.replace('"dateModified": "CHANGED"', `"dateModified": "${changedOn(one.path, made)}"`));
 }
 for (const { path } of pages) if (!existsSync(`public/${path}index.html`)) throw new Error(`${path} was not written.`);
 console.log(`${pages.length} landing pages written.`);
