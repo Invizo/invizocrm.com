@@ -119,7 +119,7 @@ MAIL_FROM="Your agency <crm@example.com>"`,
         "The page Health in InvizoCRM: database, job queue, background work and file storage are each marked as Working",
         "Settings, Health. If a part stands still, the page says what is waiting and what to do.",
       )}
-<p>${c("./bin/backup")} saves the database and the files into one folder while the app runs, and ${c("./bin/restore")} puts them into an empty installation. In our run that took 2 and 19 seconds with a small example agency.</p>`,
+<p>${c("./bin/backup")} saves the database and the files into one folder while the app runs, and ${c("./bin/restore")} puts them into an empty installation. In our run that took 2 and 19 seconds with a small example agency. <a href="/self-hosted-real-estate-crm/#backup">The commands for an update</a> are on the page about servers.</p>`,
     ),
     part(
       "limits",

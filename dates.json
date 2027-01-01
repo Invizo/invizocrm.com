@@ -17,11 +17,11 @@
  },
  "/self-hosted-real-estate-crm/": {
   "changed": "2027-01-01",
-  "content": "409c0761ef8bb48a"
+  "content": "53ff679c334d8751"
  },
  "/real-estate-crm-docker/": {
   "changed": "2027-01-01",
-  "content": "70ce5e337126ed99"
+  "content": "a2698b2e5c004cd8"
  },
  "/real-estate-crm-mcp/": {
   "changed": "2027-01-01",
@@ -45,7 +45,7 @@
  },
  "/compare/espocrm-real-estate/": {
   "changed": "2027-01-01",
-  "content": "ffd9fb3a5cf66828"
+  "content": "18133208863611a0"
  },
  "/real-estate-chatbot-open-source/": {
   "changed": "2027-01-01",
@@ -160,7 +160,7 @@
   "content": "b33d9bd61a77d230"
  },
  "/docs/backup-and-update.html": {
-  "changed": "2026-12-26",
-  "content": "11845bd86e797a7d"
+  "changed": "2027-01-01",
+  "content": "b9669d0f13c687a9"
  }
 }
