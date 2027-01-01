@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Invented homes, for trying out software. From https://invizocrm.com/feeds/openimmo/ -->
+<openimmo>
+  <uebertragung art="OFFLINE" umfang="VOLL" version="1.2.7" sendersoftware="Sample" senderversion="1"/>
+  <anbieter>
+    <anbieternr>MUSTER-1</anbieternr>
+    <firma>Musterhafen Immobilien</firma>
+    <openimmo_anid>SAMPLE00000000000000000000000001</openimmo_anid>
+    <immobilie>
+      <objektkategorie>
+        <nutzungsart WOHNEN="true" GEWERBE="false"/>
+        <vermarktungsart KAUF="true" MIETE_PACHT="false"/>
+        <objektart><haus haustyp="EINFAMILIENHAUS"/></objektart>
+      </objektkategorie>
+      <geo>
+        <plz>00000</plz>
+        <ort>Musterhafen</ort>
+        <strasse>Hafenstraße</strasse>
+        <hausnummer>14</hausnummer>
+        <land iso_land="DEU"/>
+      </geo>
+      <kontaktperson>
+        <name>Beispiel</name>
+        <email_zentrale>info@example.com</email_zentrale>
+      </kontaktperson>
+      <preise>
+        <kaufpreis>465000.00</kaufpreis>
+        <waehrung iso_waehrung="EUR"/>
+      </preise>
+      <flaechen>
+        <wohnflaeche>132</wohnflaeche>
+        <grundstuecksflaeche>410</grundstuecksflaeche>
+        <anzahl_zimmer>5</anzahl_zimmer>
+        <anzahl_schlafzimmer>3</anzahl_schlafzimmer>
+        <anzahl_badezimmer>2</anzahl_badezimmer>
+      </flaechen>
+      <zustand_angaben>
+        <baujahr>1998</baujahr>
+        <verkaufstatus stand="OFFEN"/>
+        <energiepass>
+          <epart>BEDARF</epart>
+          <wertklasse>C</wertklasse>
+        </energiepass>
+      </zustand_angaben>
+      <freitexte>
+        <objekttitel>Einfamilienhaus mit Garage am Hafen</objekttitel>
+        <objektbeschreibung>Ein Haus in einer ruhigen Straße. Die Küche öffnet sich zum Garten.</objektbeschreibung>
+        <lage>Zwei Minuten zu Fuß bis zum Hafen.</lage>
+      </freitexte>
+      <anhaenge>
+        <anhang location="EXTERN" gruppe="TITELBILD">
+          <anhangtitel>Ansicht von der Straße</anhangtitel>
+          <format>jpg</format>
+          <daten><pfad>mh-001-titel.jpg</pfad></daten>
+        </anhang>
+        <anhang location="EXTERN" gruppe="GRUNDRISS">
+          <anhangtitel>Erdgeschoss</anhangtitel>
+          <format>jpg</format>
+          <daten><pfad>mh-001-grundriss.jpg</pfad></daten>
+        </anhang>
+      </anhaenge>
+      <verwaltung_objekt>
+        <objektadresse_freigeben>true</objektadresse_freigeben>
+      </verwaltung_objekt>
+      <verwaltung_techn>
+        <objektnr_intern>1</objektnr_intern>
+        <objektnr_extern>MH-001</objektnr_extern>
+        <aktion aktionart="CHANGE"/>
+        <openimmo_obid>SAMPLE00000000000000000000000011</openimmo_obid>
+        <kennung_ursprung>sample</kennung_ursprung>
+        <stand_vom>2027-01-01</stand_vom>
+        <weitergabe_generell>true</weitergabe_generell>
+      </verwaltung_techn>
+    </immobilie>
+    <immobilie>
+      <objektkategorie>
+        <nutzungsart WOHNEN="true" GEWERBE="false"/>
+        <vermarktungsart KAUF="false" MIETE_PACHT="true"/>
+        <objektart><wohnung wohnungtyp="ETAGE"/></objektart>
+      </objektkategorie>
+      <geo>
+        <plz>00000</plz>
+        <ort>Musterhafen</ort>
+        <strasse>Marktzeile</strasse>
+        <hausnummer>31</hausnummer>
+        <land iso_land="DEU"/>
+        <etage>2</etage>
+      </geo>
+      <kontaktperson>
+        <name>Beispiel</name>
+        <email_zentrale>info@example.com</email_zentrale>
+      </kontaktperson>
+      <preise>
+        <nettokaltmiete>980.00</nettokaltmiete>
+        <warmmiete>1190.00</warmmiete>
+        <kaution>2940.00</kaution>
+        <waehrung iso_waehrung="EUR"/>
+      </preise>
+      <flaechen>
+        <wohnflaeche>74.5</wohnflaeche>
+        <anzahl_zimmer>3</anzahl_zimmer>
+        <anzahl_schlafzimmer>2</anzahl_schlafzimmer>
+        <anzahl_badezimmer>1</anzahl_badezimmer>
+      </flaechen>
+      <zustand_angaben>
+        <baujahr>2012</baujahr>
+        <verkaufstatus stand="OFFEN"/>
+        <energiepass>
+          <epart>VERBRAUCH</epart>
+          <wertklasse>B</wertklasse>
+        </energiepass>
+      </zustand_angaben>
+      <freitexte>
+        <objekttitel>Wohnung mit Balkon über dem Markt</objekttitel>
+        <objektbeschreibung>Zweites Obergeschoss mit Aufzug. Frei ab Februar.</objektbeschreibung>
+      </freitexte>
+      <anhaenge>
+        <anhang location="EXTERN" gruppe="TITELBILD">
+          <anhangtitel>Balkon</anhangtitel>
+          <format>jpg</format>
+          <daten><pfad>mh-002-titel.jpg</pfad></daten>
+        </anhang>
+      </anhaenge>
+      <verwaltung_objekt>
+        <objektadresse_freigeben>false</objektadresse_freigeben>
+      </verwaltung_objekt>
+      <verwaltung_techn>
+        <objektnr_intern>2</objektnr_intern>
+        <objektnr_extern>MH-002</objektnr_extern>
+        <aktion aktionart="CHANGE"/>
+        <openimmo_obid>SAMPLE00000000000000000000000012</openimmo_obid>
+        <kennung_ursprung>sample</kennung_ursprung>
+        <stand_vom>2027-01-01</stand_vom>
+        <weitergabe_generell>true</weitergabe_generell>
+      </verwaltung_techn>
+    </immobilie>
+  </anbieter>
+</openimmo>

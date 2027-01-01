@@ -1,0 +1,11 @@
+way: image, 2 GB, first try: the machine ran out of memory while the backup was made.
+ready after 32 s
+  highest memory use of the whole machine: 1484 MB
+  half within 0.12 s, 95 of 100 within 0.16 s
+  highest memory use of the whole machine: 1927 MB
+##[error]The runner has received a shutdown signal. This can happen when the runner service is stopped, or a manually started runner is canceled.
+
+way: build, 3 GB, two tries, and 2 GB, one try: the machine ran out of memory while the image was built.
+memory left for the system and InvizoCRM: 3072 MB, no swap
+used by the system before the start: 913 MB
+##[error]The runner has received a shutdown signal. This can happen when the runner service is stopped, or a manually started runner is canceled.

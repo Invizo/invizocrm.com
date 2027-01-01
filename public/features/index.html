@@ -7,6 +7,7 @@
 <meta name="description" content="Everything InvizoCRM does for an estate agency, with pictures: AI assistant, inbox, properties, leads, deals, calendar, automation and more.">
 <link rel="canonical" href="https://invizocrm.com/features/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="InvizoCRM">
 <meta property="og:title" content="Features - InvizoCRM">
 <meta property="og:description" content="Everything InvizoCRM does for an estate agency, with pictures: AI assistant, inbox, properties, leads, deals, calendar, automation and more.">
 <meta property="og:url" content="https://invizocrm.com/features/">
@@ -137,7 +138,7 @@
 </div>
 </article>
 <article class="feature" id="today">
-<div class="shot"><picture><img src="/pictures/today.webp" width="1600" height="922" alt="The page Today with three people waiting for an answer, the plan for the day and one task that is due" loading="lazy"></picture></div>
+<div class="shot"><picture><source media="(max-width: 640px)" srcset="/pictures/today-phone.webp" width="801" height="842"><img src="/pictures/today.webp" width="1600" height="922" alt="The page Today with three people waiting for an answer, the plan for the day and one task that is due" loading="lazy"></picture></div>
 <div class="words">
 <h3><svg class="line" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>Today and Results</h3>
 <p>Start the day with who is waiting. Look back at how fast you answer and which sources bring deals.</p>
@@ -173,7 +174,7 @@
 <div class="words">
 <h3><svg class="line" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M2 13h8"/><path d="M2 9V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-1"/><path d="m7 16 3-3-3-3"/></svg>Moving in and listing feeds</h3>
 <p>Bring your records from HubSpot, EspoCRM, Excel or CSV. See the result before anything is saved.</p>
-<ul><li>Undo a file import for 30 days</li><li>Homes in and out as RESO, BLM, OpenImmo, REAXML, Kyero or CSV</li><li>Enquiries from portals become leads</li></ul>
+<ul><li>Undo a file import for 30 days</li><li>Reads homes from RESO, BLM, OpenImmo, REAXML, Kyero and CSV files</li><li>Enquiries from portals become leads</li></ul>
 <p><a href="/docs/moving-in.html" aria-label="How it works: Moving in and listing feeds">How it works</a></p>
 </div>
 </article>
@@ -210,8 +211,36 @@
 </section>
 </main>
 <footer class="wrap">
+  <nav aria-label="More">
+    <div><h2>InvizoCRM</h2><ul>
+      <li><a href="/features/">Features</a></li>
+      <li><a href="/install/">Installation</a></li>
+      <li><a href="/docs/">Documentation</a></li>
+      <li><a href="/contact/">Contact</a></li>
+      <li><a href="/real-estate-chatbot-open-source/">Chatbot for your website</a></li>
+      <li><a href="/open-source-estate-agent-software/">For UK estate agents</a></li>
+    </ul></div>
+    <div><h2>Run it yourself</h2><ul>
+      <li><a href="/self-hosted-real-estate-crm/">Server and monthly cost</a></li>
+      <li><a href="/real-estate-crm-docker/">Docker Compose file</a></li>
+      <li><a href="/real-estate-crm-mcp/">MCP server for AI apps</a></li>
+      <li><a href="https://github.com/Invizo/invizocrm/blob/main/docs/data-flows.md">What data goes where</a></li>
+      <li><a href="https://github.com/Invizo/invizocrm/blob/main/CHANGELOG.md">Release notes</a></li>
+      <li><a href="https://github.com/Invizo/invizocrm/blob/main/LICENSE">Licence</a></li>
+    </ul></div>
+    <div><h2>Compare</h2><ul>
+      <li><a href="/compare/open-source-real-estate-crms/">Six open-source CRMs</a></li>
+      <li><a href="/compare/atomic-crm/">Atomic CRM</a></li>
+      <li><a href="/compare/espocrm-real-estate/">EspoCRM</a></li>
+      <li><a href="/compare/insulacrm-alternative/">InsulaCRM</a></li>
+    </ul></div>
+    <div><h2>Listing formats</h2><ul>
+      <li><a href="/feeds/rightmove-blm/">Rightmove BLM checker</a></li>
+      <li><a href="/feeds/openimmo/">OpenImmo</a></li>
+      <li><a href="/feeds/kyero-xml/">Kyero XML</a></li>
+    </ul></div>
+  </nav>
   <p>InvizoCRM is free software under the AGPL, version 3 or later. This page sets no cookies and loads nothing from others.</p>
-  <nav aria-label="More"><a href="/features/">Features</a><a href="/install/">Installation</a><a href="/docs/">Documentation</a><a href="/contact/">Contact</a><a href="https://github.com/Invizo/invizocrm/blob/main/docs/data-flows.md">What data goes where</a><a href="https://github.com/Invizo/invizocrm/blob/main/CHANGELOG.md">Release notes</a><a href="https://github.com/Invizo/invizocrm/blob/main/LICENSE">Licence</a></nav>
 </footer>
 <aside aria-label="Chat with us"><a class="whatsapp" href="https://wa.me/8801767588579?text=Hello%2C%20I%20have%20a%20question%20about%20InvizoCRM." target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp, opens in a new tab"><svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a></aside>
 </body>

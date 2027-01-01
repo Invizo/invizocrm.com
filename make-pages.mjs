@@ -104,7 +104,7 @@ const GROUPS = [
         id: "moving-in", icon: "folder-input", name: "Moving in and listing feeds", picture: "move", docs: "moving-in",
         alt: "The trial run of an import: 5 companies, 18 contacts, 12 leads, 12 properties, 12 deals and 13 notes",
         text: "Bring your records from HubSpot, EspoCRM, Excel or CSV. See the result before anything is saved.",
-        points: ["Undo a file import for 30 days", "Homes in and out as RESO, BLM, OpenImmo, REAXML, Kyero or CSV", "Enquiries from portals become leads"],
+        points: ["Undo a file import for 30 days", "Reads homes from RESO, BLM, OpenImmo, REAXML, Kyero and CSV files", "Enquiries from portals become leads"],
       },
     ],
   },
@@ -193,8 +193,8 @@ write("install", {
 <section class="needs" aria-labelledby="needs">
 <h2 id="needs">What you need</h2>
 <ul>
-<li>${icon("server")}<div><strong>A computer or server</strong> with 4 GB of memory and 10 GB of free disk space</div></li>
-<li>${icon("terminal")}<div><strong>Docker 28 or newer</strong> with Compose, and Git. <a href="https://docs.docker.com/get-started/get-docker/">Get Docker</a></div></li>
+<li>${icon("server")}<div><strong>A computer or server</strong> with 4 GB of memory and 10 GB of free disk space. <a href="/self-hosted-real-estate-crm/">What we measured</a></div></li>
+<li>${icon("terminal")}<div><strong>Docker 28 or newer</strong> with Compose, and Git. <a href="https://docs.docker.com/get-started/get-docker/">Get Docker</a>, or read <a href="/real-estate-crm-docker/">what the Compose file starts</a></div></li>
 <li>${icon("lock")}<div><strong>No other account.</strong> A new installation sends nothing to anyone</div></li>
 </ul>
 </section>

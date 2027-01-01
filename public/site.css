@@ -124,7 +124,8 @@ img { display: block; max-width: 100%; height: auto; }
 .whatsapp:hover::before, .whatsapp:focus-visible::before { animation: none; }
 @keyframes ring { 0% { transform: scale(1); opacity: 0.5; } 70%, 100% { transform: scale(1.7); opacity: 0; } }
 
-pre { margin: 0; padding: 24px; overflow-x: auto; border: 1px solid #303036; border-radius: 12px; background: light-dark(#18181b, #0a0a0c); color: #f4f4f5; font: 14px/1.75 ui-monospace, "SFMono-Regular", Consolas, monospace; }
+pre { margin: 0; padding: 24px; overflow-x: auto; border: 1px solid #303036; border-radius: 12px; background: light-dark(#18181b, #0a0a0c); color: #f4f4f5; font: 14px/1.75 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
+pre code { font: inherit; }
 pre span { color: #a1a1aa; }
 
 .questions { border-top: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 32px 64px; }
@@ -134,10 +135,13 @@ summary { padding: 16px 0; font-size: 18px; font-weight: 600; cursor: pointer; }
 details p { color: var(--second); padding-bottom: 8px; }
 
 .last .hero { padding-block: 72px 40px; }
-footer { padding-right: 88px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 48px; padding-block: 32px 48px; font-size: 15px; color: var(--second); }
-footer p { margin: 0; max-width: 52ch; padding-top: 10px; }
-footer nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
-footer a { display: inline-flex; align-items: center; min-height: 44px; color: var(--text); }
+footer { padding-block: 48px 56px; font-size: 15px; color: var(--second); }
+footer nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 32px 40px; }
+footer h2 { margin-bottom: 6px; font: 650 16px/1.4 Inter, system-ui, sans-serif; letter-spacing: 0; color: var(--text); max-width: none; }
+footer ul { margin: 0; padding: 0; list-style: none; }
+footer li a { display: inline-block; padding-block: 5px; color: var(--second); text-decoration: none; }
+footer li a:hover { color: var(--text); text-decoration: underline; }
+footer > p { margin: 40px 0 0; padding: 20px 88px 0 0; max-width: none; border-top: 1px solid var(--line); }
 
 @media (max-width: 860px) {
   .story ol, .questions { grid-template-columns: minmax(0, 1fr); }

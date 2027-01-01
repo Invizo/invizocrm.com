@@ -25,7 +25,7 @@ One move takes up to 10 files, 10 MB each and 20,000 rows in total. No message i
 
 ## Straight from EspoCRM
 
-Choose Connect EspoCRM on the same page. It reads your installation through its interface and changes nothing there. It also brings tasks, appointments, documents and files. This import has no undo in one step, so [make a backup](backup-and-update.html) first. [The guide for moving in](https://github.com/Invizo/invizocrm/blob/main/docs/moving-in.md) lists what comes over.
+Choose Connect EspoCRM on the same page. It reads your installation through its interface and changes nothing there. It also brings tasks, appointments, documents and files. This import has no undo in one step, so [make a backup](backup-and-update.html) first. [The guide for moving in](https://github.com/Invizo/invizocrm/blob/main/docs/moving-in.md) lists what comes over, and [this page](/compare/espocrm-real-estate/) helps you decide whether to switch.
 
 > Moving in was tested with invented data. Keep your old system until you have compared the results.
 

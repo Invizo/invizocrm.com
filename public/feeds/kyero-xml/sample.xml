@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <!-- Invented homes, for trying out software. From https://invizocrm.com/feeds/kyero-xml/ -->
+  <kyero>
+    <feed_version>3</feed_version>
+  </kyero>
+  <property>
+    <id>sample-1001</id>
+    <date>2027-01-01 08:30:00</date>
+    <ref>CASA-014</ref>
+    <price>465000</price>
+    <currency>EUR</currency>
+    <price_freq>sale</price_freq>
+    <part_ownership>0</part_ownership>
+    <leasehold>0</leasehold>
+    <new_build>0</new_build>
+    <type>villa</type>
+    <town>Nerja</town>
+    <province>Malaga</province>
+    <country>Spain</country>
+    <location_detail>Old harbour</location_detail>
+    <beds>3</beds>
+    <baths>2</baths>
+    <pool>1</pool>
+    <surface_area>
+      <built>132</built>
+      <plot>410</plot>
+    </surface_area>
+    <energy_rating>
+      <consumption>C</consumption>
+      <emissions>C</emissions>
+    </energy_rating>
+    <desc>
+      <en>A villa on a quiet street, two minutes from the harbour. The kitchen opens to the garden.</en>
+      <es>Una villa en una calle tranquila, a dos minutos del puerto. La cocina da al jardín.</es>
+    </desc>
+    <features>
+      <feature>garage</feature>
+      <feature>garden</feature>
+      <feature>air conditioning</feature>
+    </features>
+    <images>
+      <image id="1">
+        <url>https://example.com/photos/casa-014-front.jpg</url>
+      </image>
+      <image id="2">
+        <url>https://example.com/photos/casa-014-kitchen.jpg</url>
+      </image>
+      <image id="3">
+        <tags>
+          <tag>floorplan</tag>
+        </tags>
+        <url>https://example.com/photos/casa-014-plan.jpg</url>
+      </image>
+    </images>
+  </property>
+  <property>
+    <id>sample-1002</id>
+    <date>2026-12-28 11:40:00</date>
+    <ref>PISO-031</ref>
+    <price>980</price>
+    <currency>EUR</currency>
+    <price_freq>month</price_freq>
+    <type>apartment</type>
+    <town>Nerja</town>
+    <province>Malaga</province>
+    <country>Spain</country>
+    <beds>2</beds>
+    <baths>1</baths>
+    <pool>0</pool>
+    <surface_area>
+      <built>74</built>
+    </surface_area>
+    <desc>
+      <en>Second floor apartment with a lift and a balcony over the market square.</en>
+    </desc>
+    <features>
+      <feature>balcony</feature>
+      <feature>lift</feature>
+    </features>
+    <images>
+      <image id="1">
+        <url>https://example.com/photos/piso-031-balcony.jpg</url>
+      </image>
+    </images>
+  </property>
+</root>

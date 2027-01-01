@@ -1,0 +1,16 @@
+#HEADER#
+Version : 3
+EOF : '^'
+EOR : '~'
+Property Count : 3
+Generated Date : 01-Jan-2027 08:45
+
+#DEFINITION#
+AGENT_REF^ADDRESS_1^ADDRESS_2^ADDRESS_3^TOWN^POSTCODE1^POSTCODE2^FEATURE1^FEATURE2^FEATURE3^SUMMARY^DESCRIPTION^BRANCH_ID^STATUS_ID^BEDROOMS^BATHROOMS^PRICE^PRICE_QUALIFIER^PROP_SUB_ID^CREATE_DATE^UPDATE_DATE^DISPLAY_ADDRESS^PUBLISHED_FLAG^LET_DATE_AVAILABLE^LET_FURN_ID^LET_RENT_FREQUENCY^TENURE_TYPE_ID^TRANS_TYPE_ID^NEW_HOME_FLAG^MEDIA_IMAGE_00^MEDIA_IMAGE_TEXT_00^MEDIA_IMAGE_01^MEDIA_IMAGE_TEXT_01^MEDIA_FLOOR_PLAN_00^MEDIA_FLOOR_PLAN_TEXT_00^~
+
+#DATA#
+1001_RIV001^14^Harbour Street^Old Harbour^Riverton^ZZ99^1AA^Three bedrooms^Garage^Garden facing south^Semi-detached house with garage, two minutes from the harbour.^<p>A semi-detached house on a quiet street. The kitchen opens to the garden.</p><p>The garage has power and light.</p>^1001^0^3^2^465000^2^3^2026-12-01 09:00:00^2027-01-01 08:30:00^Harbour Street, Riverton^1^^^^1^1^N^1001_RIV001_IMG_00.jpg^Front^1001_RIV001_IMG_01.jpg^Kitchen^1001_RIV001_FLP_00.jpg^Ground floor^~
+1001_RIV002^Flat 2^31 Market Row^Centre^Riverton^ZZ99^2BB^Lift^Balcony^^First floor flat above the market, sold subject to contract.^<p>A first floor flat with a balcony over the market square.</p>^1001^1^2^1^285000^0^8^2026-11-10 10:15:00^2026-12-20 16:05:00^Market Row, Riverton^1^^^^2^1^N^1001_RIV002_IMG_00.jpg^Balcony^^^^^~
+1001_RIV003^6^Lighthouse Road^Harbour View^Riverton^ZZ99^3CC^Unfurnished^Parking^^Cottage to rent, free from February.^<p>A cottage with two bedrooms and a parking place.</p>^1001^0^2^1^1250^0^23^2026-12-28 11:40:00^2026-12-28 11:40:00^Lighthouse Road, Riverton^1^2027-02-01 00:00:00^2^1^^2^N^1001_RIV003_IMG_00.jpg^Front^^^^^~
+
+#END#

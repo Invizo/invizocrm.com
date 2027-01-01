@@ -3,7 +3,7 @@ title: Put it online
 description: Give your team and clients a safe address.
 ---
 
-A new installation is open on its own machine only. To let others in, you need a server, a domain and a web server with HTTPS in front.
+A new installation is open on its own machine only. To let others in, you need a server, a domain and a web server with HTTPS in front. An example with Caddy is on the page about [the Docker Compose file](/real-estate-crm-docker/#address).
 
 1. Point two addresses to your server, one for the app and one for files, for example `crm.example.com` and `files.example.com`.
 2. Put a web server with HTTPS, such as Caddy or nginx, in front. Send the first address to port 4700 and the second to port 47900.

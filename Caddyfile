@@ -13,12 +13,23 @@
 	# Pages of an earlier product with the same name. 410 tells search engines that they will not come back.
 	@gone path /terms /terms/
 	respond @gone "This page no longer exists. InvizoCRM is now an open-source real estate CRM: https://invizocrm.com/" 410
+	# The parents that the path on these pages shows.
+	redir /compare /compare/open-source-real-estate-crms/ permanent
+	redir /compare/ /compare/open-source-real-estate-crms/ permanent
+	redir /feeds /docs/feeds.html permanent
+	redir /feeds/ /docs/feeds.html permanent
 	header {
 		X-Content-Type-Options nosniff
 		Referrer-Policy strict-origin-when-cross-origin
-		Content-Security-Policy "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
 		-Server
 	}
+	# No scripts anywhere, except the BLM checker on its own page. It may run, but it may not send a file anywhere.
+	@plain not path /feeds/rightmove-blm/*
+	header @plain Content-Security-Policy "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+	@checker path /feeds/rightmove-blm/*
+	header @checker Content-Security-Policy "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+	@samples path *.blm
+	header @samples Content-Type "text/plain; charset=utf-8"
 	@kept path /fonts/* /pictures/*
 	header @kept Cache-Control "public, max-age=86400"
 	file_server

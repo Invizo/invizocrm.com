@@ -2,6 +2,7 @@
 import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { marked } from "marked";
 import { escape, page } from "./page.mjs";
+import { landingPages } from "./landing/pages.mjs";
 
 const GROUPS = [
   ["Start", ["index", "demo", "install", "first-steps"]],
@@ -83,7 +84,7 @@ ${after ? `<a href="${address(after)}"><span>Next</span>${escape(pages.get(after
 }
 writeFileSync(
   "public/sitemap.xml",
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["", "features/", "install/", "contact/", ...order.map((name) => `docs/${name === "index" ? "" : `${name}.html`}`)]
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["", "features/", "install/", "contact/", ...landingPages.map((one) => one.path), ...order.map((name) => `docs/${name === "index" ? "" : `${name}.html`}`)]
     .map((path) => `<url><loc>https://invizocrm.com/${path}</loc></url>`)
     .join("\n")}\n</urlset>\n`,
 );

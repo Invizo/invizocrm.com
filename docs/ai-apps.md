@@ -9,7 +9,7 @@ People can connect an AI app they already use, for example a chat assistant on t
 
 It can read what you can read: leads, contacts, properties, requests, deals, offers, tasks, the calendar and conversations. If you tick "Also let it add things", it can add notes, tasks and leads, move a deal, and book a visit at a free time.
 
-It can never delete or export records, send messages, or change settings and people.
+It can never delete or export records, write to a client, or change settings and people. A booked visit still sends the usual confirmation to guests with an email address, and your own rules run as they do for everyone. The [list of all 16 functions](/real-estate-crm-mcp/) says what each one does.
 
 ## Allow it
 

@@ -7,7 +7,7 @@
 .docs main p, .docs main li { max-width: 68ch; }
 .docs main > ul, .docs main > ol { margin: 0 0 16px; padding-left: 24px; }
 .docs main > ul > li, .docs main > ol > li { margin-bottom: 8px; }
-.docs code { padding: 2px 5px; border-radius: 4px; background: light-dark(#ececef, #27272b); font: 0.88em ui-monospace, "SFMono-Regular", Consolas, monospace; }
+.docs code { padding: 2px 5px; border-radius: 4px; background: light-dark(#ececef, #27272b); font: 0.88em ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
 .docs pre { margin: 0 0 20px; padding: 18px 20px; }
 .docs pre code { padding: 0; background: none; font: inherit; }
 .docs blockquote { margin: 0 0 20px; padding: 16px 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }

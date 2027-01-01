@@ -1,0 +1,29 @@
+name: Measure
+
+# Installs InvizoCRM on clean machines of different sizes. The pages on server size and Docker quote these numbers.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { way: image, gb: 2 }
+          - { way: image, gb: 4 }
+          - { way: build, gb: 3 }
+          - { way: build, gb: 4 }
+          - { way: build, gb: 8 }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: ./measure/measure.sh ${{ matrix.way }} ${{ matrix.gb }}
+      - if: always()
+        run: cat result-*.txt

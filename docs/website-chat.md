@@ -3,7 +3,7 @@ title: The chat on your website
 description: Add the chat to your website, choose its look and offer ready questions.
 ---
 
-Visitors write in a chat window on your website. The [assistant](ai-assistant.html) or your team answers. Without an assistant, every message goes to your team.
+Visitors write in a chat window on your website. The [assistant](ai-assistant.html) or your team answers. Without an assistant, every message goes to your team. To see it first, read [how a viewing is booked in the chat](/real-estate-chatbot-open-source/).
 
 ## Add the chat
 

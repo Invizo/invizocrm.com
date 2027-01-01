@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kyero XML Feed for Your CRM, with Sample File - InvizoCRM</title>
+<meta name="description" content="Read a Kyero XML feed into your own CRM. The required fields, a sample file that passes Kyero's schema, the import steps, and how homes get out again.">
+<link rel="canonical" href="https://invizocrm.com/feeds/kyero-xml/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="InvizoCRM">
+<meta property="og:title" content="Kyero XML Feed for Your CRM, with Sample File - InvizoCRM">
+<meta property="og:description" content="Read a Kyero XML feed into your own CRM. The required fields, a sample file that passes Kyero's schema, the import steps, and how homes get out again.">
+<meta property="og:url" content="https://invizocrm.com/feeds/kyero-xml/">
+<meta property="og:image" content="https://invizocrm.com/pictures/today.webp">
+<meta name="theme-color" content="#cfe0e8">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/landing.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://invizocrm.com/feeds/kyero-xml/#page",
+   "url": "https://invizocrm.com/feeds/kyero-xml/",
+   "headline": "Read a Kyero XML feed into your own CRM",
+   "description": "Read a Kyero XML feed into your own CRM. The required fields, a sample file that passes Kyero's schema, the import steps, and how homes get out again.",
+   "inLanguage": "en",
+   "datePublished": "2027-01-01",
+   "dateModified": "2027-01-01",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://invizocrm.com/#website",
+    "name": "InvizoCRM",
+    "url": "https://invizocrm.com/"
+   },
+   "about": {
+    "@type": "SoftwareApplication",
+    "@id": "https://invizocrm.com/#software",
+    "name": "InvizoCRM",
+    "url": "https://invizocrm.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://invizocrm.com/#publisher",
+    "name": "Invizo",
+    "url": "https://invizo.io"
+   },
+   "breadcrumb": {
+    "@id": "https://invizocrm.com/feeds/kyero-xml/#path"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://invizocrm.com/feeds/kyero-xml/#path",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://invizocrm.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Listing formats",
+     "item": "https://invizocrm.com/docs/feeds.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Kyero XML",
+     "item": "https://invizocrm.com/feeds/kyero-xml/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<div class="sky"><header class="wrap top">
+    <a class="name" href="/"><svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true" focusable="false"><path class="mark" stroke-width="7" stroke-linejoin="round" d="M32 9 54 26.5V49H28L10 58.5V26.5z"/><g class="mark-i"><circle cx="32" cy="23.6" r="5"/><rect x="27.4" y="32" width="9.2" height="16.6" rx="2.2"/></g></svg>InvizoCRM</a>
+    <nav aria-label="Main">
+      <a href="/features/">Features</a>
+      <a href="/install/">Installation</a>
+      <a href="/docs/">Docs</a>
+      <a href="/contact/">Contact</a>
+      <a class="icon" href="https://github.com/Invizo/invizocrm" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.5.75C6.146.75 1 5.896 1 12.25c0 5.089 3.292 9.387 7.863 10.91.575.101.79-.244.79-.546 0-.273-.014-1.178-.014-2.142-2.889.532-3.636-.704-3.866-1.35-.13-.331-.69-1.352-1.18-1.625-.402-.216-.977-.748-.014-.762.906-.014 1.553.834 1.769 1.179 1.035 1.74 2.688 1.25 3.349.948.1-.747.402-1.25.733-1.538-2.559-.287-5.232-1.279-5.232-5.678 0-1.25.445-2.285 1.178-3.09-.115-.288-.517-1.467.115-3.048 0 0 .963-.302 3.163 1.179.92-.259 1.897-.388 2.875-.388.977 0 1.955.13 2.875.388 2.2-1.495 3.162-1.179 3.162-1.179.633 1.581.23 2.76.115 3.048.733.805 1.179 1.825 1.179 3.09 0 4.413-2.688 5.39-5.247 5.678.417.36.776 1.05.776 2.128 0 1.538-.014 2.774-.014 3.162 0 .302.216.662.79.547C20.709 21.637 24 17.324 24 12.25 24 5.896 18.854.75 12.5.75Z"/></svg></a>
+    </nav>
+</header></div>
+<main id="content">
+<section class="answer sky">
+<div class="wrap">
+<div class="say">
+<nav class="path" aria-label="You are here"><ol><li><a href="/">Home</a></li><li><a href="/docs/feeds.html">Listing formats</a></li><li aria-current="page">Kyero XML</li></ol></nav>
+<h1>Read a Kyero XML feed into your own CRM</h1>
+<p class="lead">Kyero XML is the format in which agents send homes to the property portal Kyero. InvizoCRM, a free and open-source CRM, reads the same feed from a web address, an SFTP server or an upload, and shows each home before it adds one.</p>
+<p class="go"><a class="button first" href="/feeds/kyero-xml/sample.xml" download>Download the sample file</a><a class="button" href="/install/">Install InvizoCRM</a></p>
+<p class="small">Two invented homes in Spain. The file passes Kyero's own schema.</p>
+</div>
+<div class="proof">
+<p class="title">sample.xml, shortened</p>
+<pre tabindex="0" role="region" aria-label="A shortened Kyero file with one home"><code>&lt;root>
+  &lt;kyero>&lt;feed_version>3&lt;/feed_version>&lt;/kyero>
+  &lt;property>
+    &lt;id>sample-1001&lt;/id>
+    &lt;date>2027-01-01 08:30:00&lt;/date>
+    &lt;ref>CASA-014&lt;/ref>
+    &lt;price>465000&lt;/price>
+    &lt;price_freq>sale&lt;/price_freq>
+    &lt;type>villa&lt;/type>
+    &lt;town>Nerja&lt;/town>
+    &lt;province>Malaga&lt;/province>
+    &lt;beds>3&lt;/beds>
+    &lt;baths>2&lt;/baths>
+    &lt;pool>1&lt;/pool>
+    ...
+  &lt;/property>
+&lt;/root></code></pre>
+</div>
+</div>
+<svg class="street" viewBox="0 0 2600 190" preserveAspectRatio="xMinYMax slice" aria-hidden="true" focusable="false"><path class="sage" d="M-40 48h92v120h-92z"/><path class="roof" d="M-40 48l46 -36 46 36z"/><path class="frame" d="M-26 62h26v30h-26z"/><path class="lit" d="M-23 65h20v24h-20z"/><path class="frame" d="M14 62h26v30h-26z"/><path class="pane" d="M17 65h20v24h-20z"/><path class="frame" d="M-26 110h26v30h-26z"/><path class="pane" d="M-23 113h20v24h-20z"/><path class="door" d="M16 114h24v54h-24z"/><path class="clay" d="M52 48h92v120h-92z"/><path class="roof" d="M52 48l46 -36 46 36z"/><path class="frame" d="M66 62h26v30h-26z"/><path class="pane" d="M69 65h20v24h-20z"/><path class="frame" d="M106 62h26v30h-26z"/><path class="pane" d="M109 65h20v24h-20z"/><path class="frame" d="M66 110h26v30h-26z"/><path class="pane" d="M69 113h20v24h-20z"/><path class="door" d="M108 114h24v54h-24z"/><path class="roof" d="M292 30h14v40h-14z"/><path class="roof" d="M158 84 254 24l96 60z"/><path class="cream" d="M170 84h168v84h-168z"/><path class="frame" d="M190 106h26v30h-26z"/><path class="lit" d="M193 109h20v24h-20z"/><path class="frame" d="M292 106h26v30h-26z"/><path class="pane" d="M295 109h20v24h-20z"/><path class="door" d="M240 112h28v56h-28z"/><path class="trunk" d="M390 128h6v40h-6z"/><circle class="leaf" cx="393" cy="114" r="28"/><path class="clay" d="M448 24h156v144h-156z"/><path class="roof" d="M442 15h168v9h-168z"/><path class="frame" d="M467 38h26v30h-26z"/><path class="lit" d="M470 41h20v24h-20z"/><path class="frame" d="M513 38h26v30h-26z"/><path class="pane" d="M516 41h20v24h-20z"/><path class="frame" d="M559 38h26v30h-26z"/><path class="pane" d="M562 41h20v24h-20z"/><path class="frame" d="M467 80h26v30h-26z"/><path class="pane" d="M470 83h20v24h-20z"/><path class="frame" d="M513 80h26v30h-26z"/><path class="pane" d="M516 83h20v24h-20z"/><path class="frame" d="M559 80h26v30h-26z"/><path class="lit" d="M562 83h20v24h-20z"/><path class="frame" d="M467 122h26v30h-26z"/><path class="pane" d="M470 125h20v24h-20z"/><path class="frame" d="M513 122h26v30h-26z"/><path class="lit" d="M516 125h20v24h-20z"/><path class="frame" d="M559 122h26v30h-26z"/><path class="pane" d="M562 125h20v24h-20z"/><path class="sand" d="M630 48h92v120h-92z"/><path class="roof" d="M630 48l46 -36 46 36z"/><path class="frame" d="M644 62h26v30h-26z"/><path class="lit" d="M647 65h20v24h-20z"/><path class="frame" d="M684 62h26v30h-26z"/><path class="pane" d="M687 65h20v24h-20z"/><path class="frame" d="M644 110h26v30h-26z"/><path class="pane" d="M647 113h20v24h-20z"/><path class="door" d="M686 114h24v54h-24z"/><path class="sage" d="M722 48h92v120h-92z"/><path class="roof" d="M722 48l46 -36 46 36z"/><path class="frame" d="M736 62h26v30h-26z"/><path class="pane" d="M739 65h20v24h-20z"/><path class="frame" d="M776 62h26v30h-26z"/><path class="pane" d="M779 65h20v24h-20z"/><path class="frame" d="M736 110h26v30h-26z"/><path class="pane" d="M739 113h20v24h-20z"/><path class="door" d="M778 114h24v54h-24z"/><path class="trunk" d="M866 128h6v40h-6z"/><circle class="leaf" cx="869" cy="114" r="28"/><path class="roof" d="M1046 30h14v40h-14z"/><path class="roof" d="M912 84 1008 24l96 60z"/><path class="sand" d="M924 84h168v84h-168z"/><path class="frame" d="M944 106h26v30h-26z"/><path class="lit" d="M947 109h20v24h-20z"/><path class="frame" d="M1046 106h26v30h-26z"/><path class="pane" d="M1049 109h20v24h-20z"/><path class="door" d="M994 112h28v56h-28z"/><path class="sage" d="M1118 66h202v102h-202z"/><path class="roof" d="M1112 57h214v9h-214z"/><path class="frame" d="M1137 80h26v30h-26z"/><path class="lit" d="M1140 83h20v24h-20z"/><path class="frame" d="M1183 80h26v30h-26z"/><path class="pane" d="M1186 83h20v24h-20z"/><path class="frame" d="M1229 80h26v30h-26z"/><path class="pane" d="M1232 83h20v24h-20z"/><path class="frame" d="M1275 80h26v30h-26z"/><path class="lit" d="M1278 83h20v24h-20z"/><path class="frame" d="M1137 122h26v30h-26z"/><path class="pane" d="M1140 125h20v24h-20z"/><path class="frame" d="M1183 122h26v30h-26z"/><path class="pane" d="M1186 125h20v24h-20z"/><path class="frame" d="M1229 122h26v30h-26z"/><path class="lit" d="M1232 125h20v24h-20z"/><path class="frame" d="M1275 122h26v30h-26z"/><path class="pane" d="M1278 125h20v24h-20z"/><path class="trunk" d="M1372 128h6v40h-6z"/><circle class="leaf" cx="1375" cy="114" r="28"/><path class="clay" d="M1430 48h92v120h-92z"/><path class="roof" d="M1430 48l46 -36 46 36z"/><path class="frame" d="M1444 62h26v30h-26z"/><path class="lit" d="M1447 65h20v24h-20z"/><path class="frame" d="M1484 62h26v30h-26z"/><path class="pane" d="M1487 65h20v24h-20z"/><path class="frame" d="M1444 110h26v30h-26z"/><path class="pane" d="M1447 113h20v24h-20z"/><path class="door" d="M1486 114h24v54h-24z"/><path class="cream" d="M1522 48h92v120h-92z"/><path class="roof" d="M1522 48l46 -36 46 36z"/><path class="frame" d="M1536 62h26v30h-26z"/><path class="pane" d="M1539 65h20v24h-20z"/><path class="frame" d="M1576 62h26v30h-26z"/><path class="pane" d="M1579 65h20v24h-20z"/><path class="frame" d="M1536 110h26v30h-26z"/><path class="pane" d="M1539 113h20v24h-20z"/><path class="door" d="M1578 114h24v54h-24z"/><path class="sand" d="M1640 24h110v144h-110z"/><path class="roof" d="M1634 15h122v9h-122z"/><path class="frame" d="M1659 38h26v30h-26z"/><path class="lit" d="M1662 41h20v24h-20z"/><path class="frame" d="M1705 38h26v30h-26z"/><path class="pane" d="M1708 41h20v24h-20z"/><path class="frame" d="M1659 80h26v30h-26z"/><path class="pane" d="M1662 83h20v24h-20z"/><path class="frame" d="M1705 80h26v30h-26z"/><path class="pane" d="M1708 83h20v24h-20z"/><path class="frame" d="M1659 122h26v30h-26z"/><path class="pane" d="M1662 125h20v24h-20z"/><path class="frame" d="M1705 122h26v30h-26z"/><path class="lit" d="M1708 125h20v24h-20z"/><path class="roof" d="M1898 30h14v40h-14z"/><path class="roof" d="M1764 84 1860 24l96 60z"/><path class="sage" d="M1776 84h168v84h-168z"/><path class="frame" d="M1796 106h26v30h-26z"/><path class="lit" d="M1799 109h20v24h-20z"/><path class="frame" d="M1898 106h26v30h-26z"/><path class="pane" d="M1901 109h20v24h-20z"/><path class="door" d="M1846 112h28v56h-28z"/><path class="trunk" d="M1996 128h6v40h-6z"/><circle class="leaf" cx="1999" cy="114" r="28"/><path class="cream" d="M2054 66h156v102h-156z"/><path class="roof" d="M2048 57h168v9h-168z"/><path class="frame" d="M2073 80h26v30h-26z"/><path class="lit" d="M2076 83h20v24h-20z"/><path class="frame" d="M2119 80h26v30h-26z"/><path class="pane" d="M2122 83h20v24h-20z"/><path class="frame" d="M2165 80h26v30h-26z"/><path class="pane" d="M2168 83h20v24h-20z"/><path class="frame" d="M2073 122h26v30h-26z"/><path class="pane" d="M2076 125h20v24h-20z"/><path class="frame" d="M2119 122h26v30h-26z"/><path class="pane" d="M2122 125h20v24h-20z"/><path class="frame" d="M2165 122h26v30h-26z"/><path class="lit" d="M2168 125h20v24h-20z"/><path class="sage" d="M2236 48h92v120h-92z"/><path class="roof" d="M2236 48l46 -36 46 36z"/><path class="frame" d="M2250 62h26v30h-26z"/><path class="lit" d="M2253 65h20v24h-20z"/><path class="frame" d="M2290 62h26v30h-26z"/><path class="pane" d="M2293 65h20v24h-20z"/><path class="frame" d="M2250 110h26v30h-26z"/><path class="pane" d="M2253 113h20v24h-20z"/><path class="door" d="M2292 114h24v54h-24z"/><path class="clay" d="M2328 48h92v120h-92z"/><path class="roof" d="M2328 48l46 -36 46 36z"/><path class="frame" d="M2342 62h26v30h-26z"/><path class="pane" d="M2345 65h20v24h-20z"/><path class="frame" d="M2382 62h26v30h-26z"/><path class="pane" d="M2385 65h20v24h-20z"/><path class="frame" d="M2342 110h26v30h-26z"/><path class="pane" d="M2345 113h20v24h-20z"/><path class="door" d="M2384 114h24v54h-24z"/><path class="roof" d="M2568 30h14v40h-14z"/><path class="roof" d="M2434 84 2530 24l96 60z"/><path class="cream" d="M2446 84h168v84h-168z"/><path class="frame" d="M2466 106h26v30h-26z"/><path class="lit" d="M2469 109h20v24h-20z"/><path class="frame" d="M2568 106h26v30h-26z"/><path class="pane" d="M2571 109h20v24h-20z"/><path class="door" d="M2516 112h28v56h-28z"/><path class="ground" d="M-60 168h2760v22h-2760z"/></svg>
+</section>
+<section class="part" aria-labelledby="fields"><div class="wrap">
+<h2 id="fields">What a feed has to contain</h2>
+<div class="text">
+<div class="table roomy" tabindex="0" role="region" aria-label="Required fields of a Kyero feed"><table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Field</th><th role="columnheader" scope="col">Rule</th><th role="columnheader" scope="col">In InvizoCRM</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th role="rowheader" scope="row"><code>feed_version</code></th><td role="cell" data-head="Rule"><div>3, once at the top</div></td><td role="cell" data-head="In InvizoCRM"><div>Not needed</div></td></tr>
+<tr role="row"><th role="rowheader" scope="row"><code>id</code></th><td role="cell" data-head="Rule"><div>Your number for the home, up to 50 characters</div></td><td role="cell" data-head="In InvizoCRM"><div>How the home is found again</div></td></tr>
+<tr role="row"><th role="rowheader" scope="row"><code>date</code></th><td role="cell" data-head="Rule"><div>Last change, as 2027-01-01 08:30:00</div></td><td role="cell" data-head="In InvizoCRM"><div>Time of the last change</div></td></tr>
+<tr role="row"><th role="rowheader" scope="row"><code>ref</code></th><td role="cell" data-head="Rule"><div>The reference that visitors see</div></td><td role="cell" data-head="In InvizoCRM"><div>Listing number</div></td></tr>
+<tr role="row"><th role="rowheader" scope="row"><code>price</code></th><td role="cell" data-head="Rule"><div>A whole number without dots or commas</div></td><td role="cell" data-head="In InvizoCRM"><div>Price</div></td></tr>
+<tr role="row"><th role="rowheader" scope="row"><code>price_freq</code></th><td role="cell" data-head="Rule"><div><code>sale</code>, or <code>month</code> for a long-term rental</div></td><td role="cell" data-head="In InvizoCRM"><div>For sale or rent</div></td></tr>
+<tr role="row"><th role="rowheader" scope="row"><code>type</code></th><td role="cell" data-head="Rule"><div>Villa, apartment and so on</div></td><td role="cell" data-head="In InvizoCRM"><div>Type</div></td></tr>
+<tr role="row"><th role="rowheader" scope="row"><code>town</code></th><td role="cell" data-head="Rule"><div>Town</div></td><td role="cell" data-head="In InvizoCRM"><div>City</div></td></tr>
+<tr role="row"><th role="rowheader" scope="row"><code>province</code></th><td role="cell" data-head="Rule"><div>Province</div></td><td role="cell" data-head="In InvizoCRM"><div>Not read</div></td></tr>
+<tr role="row"><th role="rowheader" scope="row"><code>beds</code>, <code>baths</code></th><td role="cell" data-head="Rule"><div>Whole numbers, 0 if unknown</div></td><td role="cell" data-head="In InvizoCRM"><div>Bedrooms and bathrooms</div></td></tr>
+<tr role="row"><th role="rowheader" scope="row"><code>pool</code></th><td role="cell" data-head="Rule"><div>1 or 0</div></td><td role="cell" data-head="In InvizoCRM"><div>Not read. List it under features as well</div></td></tr>
+<tr role="row"><th role="rowheader" scope="row"><code>desc</code></th><td role="cell" data-head="Rule"><div>Text in one or more languages. Required if there are no features</div></td><td role="cell" data-head="In InvizoCRM"><div>Description, in English if there is one</div></td></tr>
+</tbody></table></div>
+<p>Useful extras are <code>currency</code> (EUR, GBP or USD), <code>surface_area</code> in square metres, <code>energy_rating</code>, <code>location</code> with coordinates, <code>features</code> and up to 50 <code>images</code>. InvizoCRM reads all of these, and from <code>energy_rating</code> only the letter for consumption. It leaves out <code>url</code>, <code>video_url</code>, <code>new_build</code>, <code>leasehold</code> and <code>country</code>. If <code>country</code> is missing, Kyero takes the home to be in Spain.</p>
+<p>The rules are from Kyero's <a href="http://feeds.kyero.com/assets/kyero_v3_import_spec.txt">import specification</a>, version 3.9.1 of 20 January 2026. A feed without reliable dates is processed once a week only.</p>
+<p class="sources"><strong>Sources, read on 1 January 2027:</strong> <a href="http://feeds.kyero.com/assets/kyero_v3_import_spec.txt">Kyero import specification, version 3.9.1</a></p>
+</div>
+</div></section>
+<section class="part" aria-labelledby="import"><div class="wrap">
+<h2 id="import">Bring a feed in</h2>
+<div class="text">
+<ol>
+<li>Ask your current software for the address of its Kyero feed, or export the file.</li>
+<li>In InvizoCRM, open Settings, Listing feeds and choose Add a feed.</li>
+<li>Choose where it comes from: a file at a web address, a folder on an SFTP server, or an upload. Then choose Kyero as the format.</li>
+<li>Set how often it is read and who gets new homes.</li>
+<li>Look at the first ten homes as they were understood. Nothing is added before you choose Start importing.</li>
+</ol>
+<p>From then on, each run compares the feed with the last one. Changed homes are updated, and homes that are gone are withdrawn, not deleted. If more than half are missing, nothing changes until an admin agrees.</p>
+</div>
+</div></section>
+<section class="part band" aria-labelledby="picture"><div class="wrap">
+<h2 id="picture">The sample file, as InvizoCRM understood it</h2>
+<div class="text">
+<figure class="shot"><picture><source media="(max-width: 640px)" srcset="/pictures/pages/feed-kyero-phone.webp" width="720" height="1290"><img src="/pictures/pages/feed-kyero.webp" width="1298" height="1634" alt="InvizoCRM shows the two homes of the sample file before it adds them. The first is open: a villa in Nerja for 465000 euros with three bedrooms, its street marked as hidden" loading="lazy"></picture><figcaption>The format has no street, only a rough place. InvizoCRM therefore marks the street as hidden on the public page, and you can add it by hand.</figcaption></figure>
+</div>
+</div></section>
+<section class="part" aria-labelledby="check"><div class="wrap">
+<h2 id="check">Check a file before you send it</h2>
+<div class="text">
+<p>Kyero publishes a schema and runs a <a href="http://validator.kyero.com/">validator</a> for feeds. On a Mac or Linux computer you can also check a file yourself:</p>
+<pre tabindex="0" role="region" aria-label="Commands to check a file against the schema"><code>curl -O http://feeds.kyero.com/assets/kyeroV3.0.xsd
+xmllint --noout --schema kyeroV3.0.xsd sample.xml</code></pre>
+<p>We ran this for the sample file on 1 January 2027, and it validates.</p>
+</div>
+</div></section>
+<section class="part" aria-labelledby="out"><div class="wrap">
+<h2 id="out">Send homes out again</h2>
+<div class="text">
+<p>InvizoCRM does not write Kyero XML. Its outgoing feeds are files that a website or portal collects:</p>
+<ol>
+<li>Under Settings, Listing feeds, choose Add an outgoing feed.</li>
+<li>Pick the homes: for sale, to rent, or those of one team.</li>
+<li>Choose XML, JSON, CSV or RESO names, and name the fields as the receiver wants them.</li>
+<li>Give the address of the feed to the receiver. It always holds the homes of that moment, and you can replace the address to end it.</li>
+</ol>
+<p>Kyero's format puts sizes, pictures and languages inside each other, and our XML has one level. To publish on Kyero, keep the program that writes your feed today.</p>
+</div>
+</div></section>
+<section class="part" aria-labelledby="limits"><div class="wrap">
+<h2 id="limits">What else to know</h2>
+<div class="text">
+<ul>
+<li>A picture marked as a floor plan arrives as an ordinary photo. You can mark it in InvizoCRM.</li>
+<li>If a home has texts in several languages, one is taken, and English comes first.</li>
+<li>The reader was tried with files made for that purpose, not yet with a feed from a real provider. Try yours on a test installation first.</li>
+</ul>
+</div>
+</div></section>
+<section class="end sky" aria-labelledby="end"><div class="wrap">
+<div>
+<h2 id="end">Look at the CRM, then try your feed</h2>
+<p>The <a href="https://demo.invizocrm.com">demo</a> shows the CRM with invented homes and takes no feeds. For yours, install InvizoCRM on your computer.</p>
+<p class="go"><a class="button first" href="/install/">Install InvizoCRM</a><a class="button" href="https://github.com/Invizo/invizocrm">Get it from GitHub</a></p>
+</div>
+<nav aria-labelledby="related"><h3 id="related">Related pages</h3><ul>
+<li><a href="/feeds/openimmo/">OpenImmo files in free, open-source software</a><p>Which German elements become which fields, with a sample file.</p></li>
+<li><a href="/feeds/rightmove-blm/">The Rightmove BLM file format, with a free checker</a><p>Every field and code number, a sample file, and a checker in your browser.</p></li>
+</ul></nav>
+</div></section>
+</main>
+<footer class="wrap">
+  <nav aria-label="More">
+    <div><h2>InvizoCRM</h2><ul>
+      <li><a href="/features/">Features</a></li>
+      <li><a href="/install/">Installation</a></li>
+      <li><a href="/docs/">Documentation</a></li>
+      <li><a href="/contact/">Contact</a></li>
+      <li><a href="/real-estate-chatbot-open-source/">Chatbot for your website</a></li>
+      <li><a href="/open-source-estate-agent-software/">For UK estate agents</a></li>
+    </ul></div>
+    <div><h2>Run it yourself</h2><ul>
+      <li><a href="/self-hosted-real-estate-crm/">Server and monthly cost</a></li>
+      <li><a href="/real-estate-crm-docker/">Docker Compose file</a></li>
+      <li><a href="/real-estate-crm-mcp/">MCP server for AI apps</a></li>
+      <li><a href="https://github.com/Invizo/invizocrm/blob/main/docs/data-flows.md">What data goes where</a></li>
+      <li><a href="https://github.com/Invizo/invizocrm/blob/main/CHANGELOG.md">Release notes</a></li>
+      <li><a href="https://github.com/Invizo/invizocrm/blob/main/LICENSE">Licence</a></li>
+    </ul></div>
+    <div><h2>Compare</h2><ul>
+      <li><a href="/compare/open-source-real-estate-crms/">Six open-source CRMs</a></li>
+      <li><a href="/compare/atomic-crm/">Atomic CRM</a></li>
+      <li><a href="/compare/espocrm-real-estate/">EspoCRM</a></li>
+      <li><a href="/compare/insulacrm-alternative/">InsulaCRM</a></li>
+    </ul></div>
+    <div><h2>Listing formats</h2><ul>
+      <li><a href="/feeds/rightmove-blm/">Rightmove BLM checker</a></li>
+      <li><a href="/feeds/openimmo/">OpenImmo</a></li>
+      <li><a href="/feeds/kyero-xml/">Kyero XML</a></li>
+    </ul></div>
+  </nav>
+  <p>InvizoCRM is free software under the AGPL, version 3 or later. This page sets no cookies and loads nothing from others.</p>
+</footer>
+<aside aria-label="Chat with us"><a class="whatsapp" href="https://wa.me/8801767588579?text=Hello%2C%20I%20have%20a%20question%20about%20InvizoCRM." target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp, opens in a new tab"><svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a></aside>
+</body>
+</html>

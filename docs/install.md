@@ -3,7 +3,7 @@ title: Install InvizoCRM
 description: Get InvizoCRM running with Docker in four steps.
 ---
 
-You need Docker 28 or newer with Compose. Building the app needs about 4 GB of memory and 10 GB of free disk space. No account at any outside service is needed.
+You need Docker 28 or newer with Compose. Building the app needs about 4 GB of memory and 10 GB of free disk space. No account at any outside service is needed. For a server, see [which size we tested and what it costs](/self-hosted-real-estate-crm/).
 
 ## 1. Get the code
 

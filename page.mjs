@@ -20,8 +20,11 @@ export const icon = (name, size = 24) => {
   return `<svg class="line" viewBox="0 0 24 24" width="${size}" height="${size}" aria-hidden="true" focusable="false">${icons[name]}</svg>`;
 };
 
-/** A whole page. `path` is its address without the domain, `section` the entry of the menu it belongs to. */
-export const page = ({ path, title, description, section, styles = [], type = "website", main }) => `<!doctype html>
+/**
+ * A whole page. `path` is its address without the domain, `section` the entry of the menu it belongs to. `data` is the
+ * description for search engines, `scripts` the addresses of scripts, which the Caddyfile has to allow for this path.
+ */
+export const page = ({ path, title, description, section, styles = [], scripts = [], type = "website", color = "#ffffff", bar = "bar", data, main }) => `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -30,19 +33,22 @@ export const page = ({ path, title, description, section, styles = [], type = "w
 <meta name="description" content="${escape(description)}">
 <link rel="canonical" href="https://invizocrm.com/${path}">
 <meta property="og:type" content="${type}">
+<meta property="og:site_name" content="InvizoCRM">
 <meta property="og:title" content="${escape(title)} - InvizoCRM">
 <meta property="og:description" content="${escape(description)}">
 <meta property="og:url" content="https://invizocrm.com/${path}">
 <meta property="og:image" content="https://invizocrm.com/pictures/today.webp">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="${color}">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/site.css">
-${styles.map((name) => `<link rel="stylesheet" href="/${name}">\n`).join("")}</head>
+${styles.map((name) => `<link rel="stylesheet" href="/${name}">\n`).join("")}${scripts.map((name) => `<script type="module" src="/${name}"></script>\n`).join("")}${
+  data ? `<script type="application/ld+json">\n${JSON.stringify(data, null, 1).replace(/</g, "\\u003c")}\n</script>\n` : ""
+}</head>
 <body>
 <a class="skip" href="#content">Skip to the content</a>
-<div class="bar">${header.replace(`href="/${section}"`, `href="/${section}" aria-current="page"`)}</div>
+<div class="${bar}">${section ? header.replace(`href="/${section}"`, `href="/${section}" aria-current="page"`) : header}</div>
 ${main}
 ${footer}
 ${whatsapp}
