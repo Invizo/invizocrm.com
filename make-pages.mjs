@@ -20,7 +20,7 @@ const GROUPS = [
     title: "Answer every enquiry",
     features: [
       {
-        id: "assistant", icon: "bot-message-square", name: "AI assistant on your website", picture: "chat", docs: "ai-assistant",
+        id: "assistant", icon: "bot-message-square", name: "AI assistant on your website", picture: "chat", docs: "ai-assistant", more: [["How a viewing is booked", "/real-estate-chatbot-open-source/"]],
         alt: "The website of an example agency with the chat open. The assistant offers free viewing times for 31 Market Row",
         text: "It answers buyers in the chat, finds homes that fit and books the viewing once they say yes.",
         points: ["Answers from your homes, help articles, files and web pages", "Offers only times when the agent is free", "Hands over to a person when it should", "Works with the AI service you choose, or with chat flows without AI"],
@@ -66,7 +66,7 @@ const GROUPS = [
     title: "Bring the deal home",
     features: [
       {
-        id: "deals", icon: "square-kanban", name: "Deals and offers", picture: "deals", docs: "deals",
+        id: "deals", icon: "square-kanban", name: "Deals and offers", picture: "deals", docs: "deals", more: [["In UK terms", "/open-source-estate-agent-software/"]],
         alt: "The deal board with the stages Valuation booked, Instruction signed, On the market and Offer accepted",
         text: "A board for selling, buying and renting. Deals that wait too long are marked as stuck.",
         points: ["Offers and counter-offers with an end date", "A closing checklist that starts when you accept an offer", "Commission split between agency, agents and partners"],
@@ -101,7 +101,7 @@ const GROUPS = [
         points: ["Send through ToSend, Resend or your own mail server", "WhatsApp and texts through your own Telnyx account", "Read your mailbox next to your clients"],
       },
       {
-        id: "moving-in", icon: "folder-input", name: "Moving in and listing feeds", picture: "move", docs: "moving-in",
+        id: "moving-in", icon: "folder-input", name: "Moving in and listing feeds", picture: "move", docs: "moving-in", more: [["Moving from EspoCRM", "/compare/espocrm-real-estate/"], ["Check a BLM file", "/feeds/rightmove-blm/"]],
         alt: "The trial run of an import: 5 companies, 18 contacts, 12 leads, 12 properties, 12 deals and 13 notes",
         text: "Bring your records from HubSpot, EspoCRM, Excel or CSV. See the result before anything is saved.",
         points: ["Undo a file import for 30 days", "Reads homes from RESO, BLM, OpenImmo, REAXML, Kyero and CSV files", "Enquiries from portals become leads"],
@@ -118,7 +118,7 @@ const GROUPS = [
         points: ["Teams and branches with their own area", "Two-step sign-in and company sign-in", "A history of every change"],
       },
       {
-        id: "developers", icon: "code-xml", name: "API, webhooks and AI apps", picture: "developers", docs: "api",
+        id: "developers", icon: "code-xml", name: "API, webhooks and AI apps", picture: "developers", docs: "api", more: [["All 16 functions for AI apps", "/real-estate-crm-mcp/"]],
         alt: "The API documentation inside InvizoCRM with an example call and the limits",
         text: "Connect your own tools, or let your own AI app work in the CRM with your rights and nothing more.",
         points: ["Documentation that fits your version", "Signed webhooks when something happens", "AI apps connect through MCP and can never delete or export"],
@@ -142,7 +142,7 @@ const feature = (one, eager) => `<article class="feature" id="${one.id}">
 <h3>${icon(one.icon, 28)}${escape(one.name)}</h3>
 <p>${escape(one.text)}</p>
 <ul>${one.points.map((point) => `<li>${escape(point)}</li>`).join("")}</ul>
-<p><a href="/docs/${one.docs}.html" aria-label="How it works: ${escape(one.name)}">How it works</a></p>
+<p class="links"><a href="/docs/${one.docs}.html" aria-label="How it works: ${escape(one.name)}">How it works</a>${(one.more ?? []).map(([words, to]) => `<a href="${to}">${escape(words)}</a>`).join("")}</p>
 </div>
 </article>`;
 
@@ -169,6 +169,7 @@ ${features.map((one, place) => feature(one, at === 0 && place === 0)).join("\n")
 <h2>See it with your own eyes</h2>
 <p class="lead">The demo gives you a private copy with invented homes and people. A script plays the AI there. No account is needed.</p>
 <p class="go"><a class="button first" href="https://demo.invizocrm.com">Try the demo</a><a class="button" href="/install/">Install it</a></p>
+<p>Still choosing? <a href="/compare/open-source-real-estate-crms/">We compared six open-source real estate CRMs</a>.</p>
 <p class="small">The pictures show the example agency. All names and homes in them are invented. AI services, WhatsApp, email services, calendars and listing servers were tried with stand-ins only, so test each one before you rely on it.</p>
 </section>
 </main>`,

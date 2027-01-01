@@ -64,3 +64,4 @@
   .steps > li { padding-left: 52px; }
   .stuck, .direct { padding: 24px 20px; }
 }
+.words .links { display: flex; flex-wrap: wrap; gap: 8px 22px; }
