@@ -27,8 +27,17 @@ Nothing is sent until an admin turns sending on under **Settings > Health**. Mak
 ## Update
 
 1. Read the [release notes](https://github.com/Invizo/invizocrm/blob/main/CHANGELOG.md) and make a backup.
-2. Get the new version, for example `git fetch --tags && git checkout` with the name of the release.
-3. Run `docker compose build && docker compose up -d --wait`.
+2. Run this in the folder of InvizoCRM:
+
+```sh
+git pull
+docker compose build
+docker compose up -d --wait
+```
+
+The database is brought up to date before the new version starts. If you use the ready-made image instead of building it, take [the commands for the image](/self-hosted-real-estate-crm/#backup).
+
+Does `git pull` say "You are not currently on a branch"? Then you installed from a fixed version, as the page on GitHub used to say. Run `git switch main` once and start again. Your data and your `.env` stay as they are.
 
 ## See if everything works
 

@@ -90,7 +90,7 @@ ${code("Command for a backup", "./bin/backup")}
 ${code("Commands to restore a backup", "./bin/restore backups/2027-01-01-0300\ndocker compose up -d --wait")}
 <p>Keep ${c(".env")} apart from the backups. It holds the keys that open saved passwords, and it is not part of the backup folder. For an update, read the <a href="${GITHUB}/blob/main/CHANGELOG.md">release notes</a>, make a backup, and then:</p>
 ${code("Commands for an update with the ready-made image", "git pull\ndocker pull ghcr.io/invizo/invizocrm:main\ndocker tag ghcr.io/invizo/invizocrm:main invizocrm:local\ndocker compose up -d --wait --no-build")}
-<p>If you build it yourself, <a href="/docs/backup-and-update.html">the guide for updates</a> has the command.</p>`,
+<p>Does ${c("git pull")} say “You are not currently on a branch”? Then you installed from a fixed version. Run ${c("git switch main")} once and start again. If you build the image yourself, <a href="/docs/backup-and-update.html">the guide for updates</a> has the commands.</p>`,
     ),
     part(
       "team",

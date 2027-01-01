@@ -71,6 +71,7 @@ const SAYINGS = {
   "espo.built": ["An extension for EspoCRM", "espoPage"],
   "espo.release": ["1.8.8, 31 December 2026", "espoCode"],
   "espo.has": ["Properties and Requests, matched both ways", "espoPage"],
+  "espo.rent": ["Rent is a type of request, with its own markup. Landlords and tenants can be contacts of a property", "espoPage"],
   "espo.map": ["A map, and places as a tree", "espoPage"],
   "espo.mail": ["Sent by the system when you turn it on", "espoPage"],
   "espo.amount": ["worked out from a markup", "espoPage"],

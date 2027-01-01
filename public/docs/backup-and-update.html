@@ -68,9 +68,14 @@ docker compose up -d --wait
 <h2 id="update">Update</h2>
 <ol>
 <li>Read the <a href="https://github.com/Invizo/invizocrm/blob/main/CHANGELOG.md">release notes</a> and make a backup.</li>
-<li>Get the new version, for example <code>git fetch --tags &amp;&amp; git checkout</code> with the name of the release.</li>
-<li>Run <code>docker compose build &amp;&amp; docker compose up -d --wait</code>.</li>
+<li>Run this in the folder of InvizoCRM:</li>
 </ol>
+<pre tabindex="0"><code class="language-sh">git pull
+docker compose build
+docker compose up -d --wait
+</code></pre>
+<p>The database is brought up to date before the new version starts. If you use the ready-made image instead of building it, take <a href="/self-hosted-real-estate-crm/#backup">the commands for the image</a>.</p>
+<p>Does <code>git pull</code> say &quot;You are not currently on a branch&quot;? Then you installed from a fixed version, as the page on GitHub used to say. Run <code>git switch main</code> once and start again. Your data and your <code>.env</code> stay as they are.</p>
 <h2 id="see-if-everything-works">See if everything works</h2>
 <p><strong>Settings &gt; Health</strong> shows each part: database, queue, background work, file storage and connected services. If something stands still, it says what waits and what to do. <strong>Settings &gt; Failed jobs</strong> lists work that failed five times and lets you run it again.</p>
 <h2 id="data">Data</h2>
