@@ -14,6 +14,8 @@ To look at it: `python3 -m http.server 4802 --directory public`, then open http:
 
 To run it: `docker build -t invizocrm-site . && docker run -p 8080:80 invizocrm-site`. It needs a proxy with HTTPS in front.
 
+A merge into `main` puts the site online by itself: GitHub tells Coolify, which builds the image and replaces the old one.
+
 The icons are from [Lucide](https://lucide.dev) under the ISC licence, see `icons/LICENSE.txt`. The WhatsApp mark belongs to its owner and only links to a chat.
 
 The pictures are taken from the running product with the example agency. All names and homes in them are invented. The fonts Inter and
