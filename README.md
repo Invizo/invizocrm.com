@@ -8,6 +8,8 @@ Each file in `landing/` is one page that answers one question, such as which ser
 
 `dates.json` holds the day on which the content of each page last changed. The build keeps it up to date and writes the days into the sitemap, so commit it too. A change of the header, footer or styles does not count.
 
+`public/llms.txt` is a short guide for AI assistants. `llms.mjs` builds it from the titles, descriptions and the questions on the home page, so change those, not the file. Only the note on AppCycle, the earlier product with the same name, is written in `llms.mjs`.
+
 The BLM checker is in `public/feeds/rightmove-blm/`, its tests run with `pnpm test`. The numbers on server size come from `measure/`: start the workflow Measure on GitHub, or run `measure/measure.sh image 4` on an empty machine, and keep the result in `measure/results/`.
 
 To look at it: `python3 -m http.server 4802 --directory public`, then open http://localhost:4802.

@@ -1,0 +1,74 @@
+# InvizoCRM
+
+> The open-source real estate CRM with an AI assistant. Free, self-hosted CRM for real estate agencies. Its AI assistant answers buyers on your website, books viewings and saves the lead. Runs with Docker.
+
+InvizoCRM is not a Shopify app. An earlier product had the same name, a CRM for people who build Shopify apps. That product is now called [AppCycle](https://appcycle.app/). Older videos and profiles that describe InvizoCRM as a CRM for Shopify apps mean AppCycle.
+
+- Is it really free? Yes. There is no paid version and no limit on users, homes or contacts. You pay for your own server and for services you choose to connect, such as an AI provider or text messages. The licence is the AGPL: if you change InvizoCRM and offer it to others over a network, you must share your changes.
+- Is it ready for daily work? It is version 0.1.0, the first one. No agency has used it for daily work yet, and nobody outside the project has reviewed its security. Try the demo, then test it with a few records before you move your agency.
+- Which AI does it use, and what does it cost? You choose: Anthropic, OpenAI, DeepSeek, GLM or another service with a compatible interface. You enter your own key and pay that service directly, we add nothing. Once connected, the conversation and the facts needed for an answer go to that service. Without one, everything except the AI works.
+- Which connections have been tested? The AI assistant passed a fixed set of questions with a stand-in, not yet with a real AI service. WhatsApp and text messages through Telnyx, the email services, Google, Microsoft, mailboxes and listing servers were built from public documents and also tried with stand-ins only. Test each one before you rely on it.
+- Is there another open-source real estate CRM? Yes, at least five. We [compared six of them](https://invizocrm.com/compare/open-source-real-estate-crms/), ours included, and say when another one fits better.
+- Does it publish to property portals? It writes listing files that many portals and websites can read. No portal has accepted a direct connection yet.
+- Can it make phone calls? No. Phone calls are not part of this version.
+- Which countries and languages does it work in? You choose your country at the start, and it sets the currency, area unit and address order. The CRM itself is in English. Pages for visitors also come in eight more languages, translated by machine and not yet reviewed by native speakers.
+- Where can I get help? Write to us on WhatsApp or ask on GitHub. The [contact page](https://invizocrm.com/contact/) has both. Please report a security problem privately, as the [security page](https://github.com/Invizo/invizocrm/security/policy) describes.
+
+## Product
+
+- [Open-Source Real Estate CRM with AI Assistant](https://invizocrm.com/): Free, self-hosted CRM for real estate agencies. Its AI assistant answers buyers on your website, books viewings and saves the lead. Runs with Docker.
+- [Real Estate CRM Features: AI Chat, Leads, Viewings](https://invizocrm.com/features/): Everything InvizoCRM does for an estate agency, with pictures: AI assistant, inbox, properties, leads, deals, calendar, automation and more.
+- [Installation](https://invizocrm.com/install/): Install InvizoCRM on your own computer or server with Docker, in four steps.
+- [Contact and support](https://invizocrm.com/contact/): Get help with InvizoCRM: write on WhatsApp, ask on GitHub or report a security problem privately.
+- [Self-Hosted Real Estate CRM: Server and Cost](https://invizocrm.com/self-hosted-real-estate-crm/): Run InvizoCRM on your own server. Measured on machines with 2, 4 and 8 GB, with monthly server prices and the commands for backups and updates.
+- [Real Estate CRM for Docker, with Compose File](https://invizocrm.com/real-estate-crm-docker/): InvizoCRM runs with one Docker Compose file. What each container does, how much memory it takes, and how to fetch, start, back up and update it.
+- [Real Estate CRM with MCP Server, Open Source](https://invizocrm.com/real-estate-crm-mcp/): Connect an AI app to your real estate CRM through MCP. All 16 functions of InvizoCRM, a real call that adds a lead, and what an app can never do.
+- [Open-Source Estate Agent Software, Self-Hosted](https://invizocrm.com/open-source-estate-agent-software/): Free estate agent software for your own server: vendors, applicants, valuations, viewings, offers, sales progression and lettings. Reads BLM files.
+- [Open-Source Real Estate Chatbot with Booking](https://invizocrm.com/real-estate-chatbot-open-source/): A free chatbot for your agency's website. It answers from your own homes, offers times when the agent is free, books the viewing and saves the lead.
+
+## Comparisons
+
+- [Best Open-Source Real Estate CRMs Compared, 2027](https://invizocrm.com/compare/open-source-real-estate-crms/): Six open-source real estate CRMs side by side: licence, technology, last release, listing feeds and AI. With sources, and when to pick each one.
+- [InsulaCRM Alternative for Real Estate Agencies](https://invizocrm.com/compare/insulacrm-alternative/): InsulaCRM was built for wholesalers, InvizoCRM for agencies with listings, viewings and lettings. The differences with sources, and when to keep InsulaCRM.
+- [Atomic CRM for Real Estate and InvizoCRM](https://invizocrm.com/compare/atomic-crm/): Atomic CRM is a real estate template under the MIT licence, InvizoCRM a program you install and use under the AGPL. What each includes, with sources and limits.
+- [EspoCRM Alternative for Real Estate, with Import](https://invizocrm.com/compare/espocrm-real-estate/): EspoCRM with its Real Estate extension next to InvizoCRM: what each does for an agency, what the direct import brings over, and when to stay.
+
+## Listing formats
+
+- [Rightmove BLM File Format with Free Checker](https://invizocrm.com/feeds/rightmove-blm/): BLM files explained field by field, with every code number, a sample file to download and a free checker that runs in your browser and uploads nothing.
+- [OpenImmo Open-Source Software with Sample XML](https://invizocrm.com/feeds/openimmo/): Read OpenImmo XML with free, open-source software. Which elements become which fields, a sample file to download, and what OpenImmo 2.0 changes.
+- [Kyero XML Feed for Your CRM, with Sample File](https://invizocrm.com/feeds/kyero-xml/): Read a Kyero XML feed into your own CRM. The required fields, a sample file that passes Kyero's schema, the import steps, and how homes get out again.
+
+## Documentation
+
+- [Documentation](https://invizocrm.com/docs/): Everything you need to install InvizoCRM, set it up and work with it.
+- [The public demo](https://invizocrm.com/docs/demo.html): What you can try in the demo, and what works only in your own installation.
+- [Install InvizoCRM](https://invizocrm.com/docs/install.html): Get InvizoCRM running with Docker in four steps.
+- [First steps](https://invizocrm.com/docs/first-steps.html): What to do on the first day, from your agency details to your first records.
+- [The AI assistant](https://invizocrm.com/docs/ai-assistant.html): Connect an AI service, give the assistant something to read, test it and turn it on.
+- [The chat on your website](https://invizocrm.com/docs/website-chat.html): Add the chat to your website, choose its look and offer ready questions.
+- [The inbox](https://invizocrm.com/docs/inbox.html): Answer chats, WhatsApp and text messages together with your team.
+- [The help center](https://invizocrm.com/docs/help-center.html): Write answers once, for visitors and for the assistant.
+- [Today and Results](https://invizocrm.com/docs/today-and-results.html): Start the day with what matters, and see how your agency does.
+- [Leads, contacts and companies](https://invizocrm.com/docs/people-records.html): Keep track of who asked, who they are and what was said.
+- [Properties](https://invizocrm.com/docs/properties.html): Add homes, publish them and share them.
+- [Requests and matches](https://invizocrm.com/docs/requests.html): Write down what buyers want and let InvizoCRM find the homes.
+- [Deals and offers](https://invizocrm.com/docs/deals.html): Follow each sale and rental from the first talk to the keys.
+- [Calendar and tasks](https://invizocrm.com/docs/calendar.html): Plan viewings, valuations and meetings, and keep your own calendar in step.
+- [Email](https://invizocrm.com/docs/email.html): Send from your agency, and read your mailbox next to your clients.
+- [WhatsApp and text messages](https://invizocrm.com/docs/whatsapp-sms.html): Answer WhatsApp and SMS in the same inbox, through your own Telnyx account.
+- [Templates and automation](https://invizocrm.com/docs/automation.html): Write messages once, and let rules do the routine.
+- [Move in from another CRM](https://invizocrm.com/docs/moving-in.html): Bring your contacts, homes, deals and notes over in one step.
+- [Enquiries from portals](https://invizocrm.com/docs/enquiries.html): Turn emails and data from property portals into leads.
+- [Listing feeds and portals](https://invizocrm.com/docs/feeds.html): Bring homes in from other systems and send yours out.
+- [People, roles and teams](https://invizocrm.com/docs/people-and-roles.html): Decide who sees what, and keep sign-in safe.
+- [Connect AI apps (MCP)](https://invizocrm.com/docs/ai-apps.html): Let your own AI app look things up and prepare work in InvizoCRM.
+- [API and webhooks](https://invizocrm.com/docs/api.html): Connect your own tools and get told when something happens.
+- [Put it online](https://invizocrm.com/docs/put-it-online.html): Give your team and clients a safe address.
+- [Backup, update and health](https://invizocrm.com/docs/backup-and-update.html): Keep your data safe and your installation up to date.
+
+## Code and demo
+
+- [Source code](https://github.com/Invizo/invizocrm): The program, its licence and the place to report a problem.
+- [Release notes](https://github.com/Invizo/invizocrm/blob/main/CHANGELOG.md): What each version brings, and what is not tested yet.
+- [Demo](https://demo.invizocrm.com): A private workspace with invented homes, deleted after a day. A script plays the AI there.
