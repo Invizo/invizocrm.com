@@ -1,9 +1,10 @@
-// Writes public/docs/*.html and public/sitemap.xml from docs/*.md. Run `pnpm run pages` after a change and commit both.
+// Writes public/docs/*.html from docs/*.md, then public/sitemap.xml and public/llms.txt from all pages. Run `pnpm run pages` after a change and commit the result.
 import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { marked } from "marked";
 import { changedOn } from "./dates.mjs";
 import { escape, page } from "./page.mjs";
 import { landingPages } from "./landing/pages.mjs";
+import { llms } from "./llms.mjs";
 
 const GROUPS = [
   ["Start", ["index", "demo", "install", "first-steps"]],
@@ -83,11 +84,13 @@ ${after ? `<a href="${address(after)}"><span>Next</span>${escape(pages.get(after
     }),
   );
 }
+const paths = ["", "features/", "install/", "contact/", ...landingPages.map((one) => one.path), ...order.map((name) => `docs/${name === "index" ? "" : `${name}.html`}`)];
 writeFileSync(
   "public/sitemap.xml",
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["", "features/", "install/", "contact/", ...landingPages.map((one) => one.path), ...order.map((name) => `docs/${name === "index" ? "" : `${name}.html`}`)]
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths
     .map((path) => `<url><loc>https://invizocrm.com/${path}</loc><lastmod>${changedOn(path, readFileSync(`public/${path.endsWith(".html") ? path : `${path}index.html`}`, "utf8"))}</lastmod></url>`)
     .join("\n")}\n</urlset>\n`,
 );
+writeFileSync("public/llms.txt", llms(paths));
 writeFileSync("public/robots.txt", "User-agent: *\nAllow: /\nSitemap: https://invizocrm.com/sitemap.xml\n");
 console.log(`${order.length} pages written.`);
